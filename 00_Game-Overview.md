@@ -5,5 +5,5 @@
 ## Fantasy World - D&D 5th Ed. for Scenes
 ### The Big Idea: The Undead are Victorious
 
-[Game Palette](1_Palette)
+[Game Palette](01_Palette)
 
