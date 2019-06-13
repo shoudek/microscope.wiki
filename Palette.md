@@ -1,4 +1,3 @@
-# Pallate
 ## Add
 
 * Intelligent aritfacts
