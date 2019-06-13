@@ -1,6 +1,6 @@
 # Princess Askana
 
-**PERIOD**
+**EVENT**
 
 Askana spends a summer with the Vicar, wining his heart. 
 
