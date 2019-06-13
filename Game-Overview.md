@@ -1,7 +1,7 @@
 # Microscope Game Overview
-Contributors: Sobhi; Aaron; Bryant; Forest; Shane
-Date: Monday June 10, 2019
+* Contributors: Sobhi; Aaron; Bryant; Forest; Shane
+* Date: Monday June 10, 2019
 
 ## Fantasy World - D&D 5th Ed. for Scenes
-## The Big Idea: The Undead are Victorious
+### The Big Idea: The Undead are Victorious
 
